@@ -1,0 +1,20 @@
+{
+  "name": "aetheris-multi-agent-researcher",
+  "version": "1.0.0",
+  "description": "Autonomous Multi-Agent Research Assistant web application demonstrating high-fidelity collaboration, credibility gauges, and interactive publishing briefs.",
+  "main": "index.html",
+  "type": "module",
+  "scripts": {
+    "dev": "npx http-server -p 8080 -o",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "multi-agent",
+    "ai",
+    "researcher",
+    "verification",
+    "fact-check"
+  ],
+  "author": "Antigravity Pair Programmer",
+  "license": "MIT"
+}
